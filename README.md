@@ -1,70 +1,137 @@
-# Getting Started with Create React App
+# 🎯 Sorteador de Nomes
+Aplicação web desenvolvida em React.js para realização de sorteios aleatórios a partir de uma lista de nomes.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este projeto foi desenvolvido para um evento corporativo da empresa onde eu atuava, com prazo de apenas **4 horas para implementação e entrega no mesmo dia**. A aplicação foi utilizada oficialmente durante o evento, atendendo à necessidade de uma solução simples, rápida e funcional.
 
-## Available Scripts
+Ao acionar o botão "Sortear Agora", o sistema seleciona dinamicamente um nome da lista e o exibe na interface utilizando geração de índice aleatório. 
 
-In the project directory, you can run:
+## 📸 Interface da Aplicação
 
-### `npm start`
+<img width="1898" height="874" alt="image" src="https://github.com/user-attachments/assets/d4e1f822-2eb1-4bb6-a304-f5c821389697" />
+<img width="1900" height="875" alt="image" src="https://github.com/user-attachments/assets/00f4e745-fee3-44cf-9b56-b1896977cc72" />
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+## 📌 Contexto e Objetivo
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+A aplicação foi desenvolvida com foco em:
 
-### `npm run build`
+- Entrega rápida sob prazo curto
+- Simplicidade e clareza na experiência do usuário
+- Estrutura organizada e de fácil manutenção
+- Aplicação prática de fundamentos do React
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 Tecnologias Utilizadas
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React.js
+-JavaScript (ES6+)
+- CSS3
+- Node.js
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Funcionalidades
 
-### `npm run eject`
+- Sorteio aleatório de nomes
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Interface responsiva e intuitiva
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Atualização dinâmica do resultado
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- Estrutura modularizada em componentes
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🧠 Lógica de Funcionamento
 
-## Learn More
+A aplicação utiliza:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Um array contendo os nomes disponíveis para sorteio.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- A função Math.random() para gerar um índice aleatório.
 
-### Code Splitting
+- Atualização do estado com useState para exibir o nome sorteado na tela.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🛠️ Como Executar o Projeto Localmente
 
-### Analyzing the Bundle Size
+Siga as instruções abaixo para rodar a aplicação em seu ambiente local.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 1️⃣ Pré-requisitos
 
-### Making a Progressive Web App
+Certifique-se de ter instalado:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- Node.js (versão LTS recomendada)
+Download: https://nodejs.org/
 
-### Advanced Configuration
+- NPM (instalado junto com Node.js)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Git
 
-### Deployment
+Verifique se o Node está instalado corretamente:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+node -v
+```  
+ ```bash
+ npm -v
+```
 
-### `npm run build` fails to minify
+### 2️⃣ Clonar o Repositório
+```bash
+git clone https://github.com/Taynah-M-Alves/SorteadorDeNomes.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+### 3️⃣ Instalar Dependências
+```bash
+npm install
+```
+
+
+Esse comando instalará todas as dependências listadas no package.json.
+
+### 4️⃣ Executar a Aplicação
+
+Como o projeto foi criado com Create React App:
+
+```bash
+npm start
+```
+
+
+### 5️⃣ Acessar no Navegador
+
+Após executar o comando, o terminal exibirá a URL local:
+
+```bash
+http://localhost:5173
+```
+
+
+ou
+
+```bash
+http://localhost:3000
+```
+
+
+Abra no navegador para visualizar a aplicação.
+
+### 📁 Estrutura do Projeto
+```src/
+ ├── assets/
+ ├── App.jsx
+ ├── App.css
+ ├── index.jsx
+ └── index.css
+```
+
+### 📈 Possíveis Evoluções
+
+- Adição dinâmica de nomes
+
+- Upload de lista via CSV
+
+- Histórico de sorteios
+
+
+### 👩‍💻 Autora
+
+Desenvolvido por Taynah de Micheli Alves  
+Projeto desenvolvido para aplicação prática em ambiente corporativo, com foco em entrega ágil, organização de código e experiência do usuário.
