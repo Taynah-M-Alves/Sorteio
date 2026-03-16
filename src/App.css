@@ -1,4 +1,4 @@
-/* FUNDO PRINCIPAL */
+
 .sorteio-container {
   min-height: 100vh;
   background: linear-gradient(135deg, #0b1d3a, #0e2a5c, #000);
@@ -12,7 +12,6 @@
   overflow: hidden;
 }
 
-/* EFEITO DE LUZ DE FUNDO */
 .sorteio-container::before {
   content: "";
   position: absolute;
@@ -26,7 +25,6 @@
   left: 100px;
 }
 
-/* HEADER */
 .header {
   text-align: center;
   margin-bottom: 40px;
@@ -53,7 +51,6 @@
   font-size: 16px;
 }
 
-/* CARD DO CARROSSEL */
 .carousel-card {
   width: 600px;
   background: rgba(255, 255, 255, 0.05);
@@ -78,7 +75,6 @@
   }
 }
 
-/* NOMES */
 .nome-item {
   position: absolute;
   left: 0;
@@ -93,7 +89,6 @@
   animation-delay: var(--delay);
 }
 
-/* NOME DESTACADO */
 .nome-destaque {
   font-size: 26px;
   font-weight: bold;
@@ -102,7 +97,7 @@
   text-shadow: 0 0 12px rgba(250, 204, 21, 0.6);
 }
 
-/* BOTÃO PRINCIPAL */
+
 .btn-sortear {
   display: flex;
   align-items: center;
@@ -124,7 +119,6 @@
   transform: scale(1.05);
 }
 
-/* BOTÃO SECUNDÁRIO */
 .btn-gerenciar {
   display: flex;
   align-items: center;
@@ -145,7 +139,6 @@
   background: rgba(0, 68, 255, 0.35);
 }
 
-/* FUNDO ESCURO */
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -160,7 +153,6 @@
   backdrop-filter: blur(6px);
 }
 
-/* CAIXA DO MODAL */
 .modal-content {
   background: linear-gradient(135deg, #0b1d3a, #0e2a5c);
   padding: 50px;
@@ -171,7 +163,6 @@
   animation: modalFade 0.4s ease;
 }
 
-/* ANIMAÇÃO */
 @keyframes modalFade {
   from {
     transform: scale(0.7);
@@ -183,7 +174,7 @@
   }
 }
 
-/* BOTÃO FECHAR */
+
 .btn-fechar {
   margin-top: 30px;
   padding: 12px 30px;
